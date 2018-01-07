@@ -29,7 +29,7 @@ There are two ways to start Nióbio RPC Wallet:
 
 === Start with a remote connection to the Daemon ===
 
-Remote connection allows you to bind your Nióbio RPC Wallet to a remote Nióbio daemon (Karbowanecd). You may establish Nióbio daemon on both local and remote machines and connect to. Such type of connection allows you to start Nióbio RPC Wallet on a relatively slow machine while heavy loaded daemon is going to work on a separate powerful server. 
+Remote connection allows you to bind your Nióbio RPC Wallet to a remote Nióbio daemon (Niobiod). You may establish Nióbio daemon on both local and remote machines and connect to. Such type of connection allows you to start Nióbio RPC Wallet on a relatively slow machine while heavy loaded daemon is going to work on a separate powerful server. 
 
 * For local daemons use localhost or 127.0.0.1 as an IP address.
 * For remote daemons specify the remote daemon's IP address.
@@ -40,7 +40,7 @@ Use the following command to start Nióbio RPC Wallet with a remote connection:
 
  $ ./walletd --container-file=<mycontainer> --container-password=<mypass> --daemon-address=<remote_ip> --daemon-port=8313
 
-Note: Nióbio daemon (Karbowanecd) should be running at the moment RPC wallet is starting in a remote connection mode.
+Note: Nióbio daemon (Niobiod) should be running at the moment RPC wallet is starting in a remote connection mode.
 
 Note: Nióbio RPC Wallet will still provide some functionality even if Daemon server fails. For example, you will be able to generate addresses for your users.
 
@@ -81,12 +81,12 @@ Please note, Nióbio RPC Wallet config file may consist only of these options:
 | --bind-port=8071
 |-
 | daemon-address
-| Nióbio daemon (Karbowanecd) address for remote daemon connection infrastructure
+| Nióbio daemon (Niobiod) address for remote daemon connection infrastructure
 | daemon-address = 127.0.0.1
 | --daemon-address=127.0.0.1
 |- 
 | daemon-port
-| Nióbio daemon (Karbowanecd) port for remote daemon connection infrastructure. Default Nióbio daemon ports are 8313 and 8081
+| Nióbio daemon (Niobiod) port for remote daemon connection infrastructure. Default Nióbio daemon ports are 8313 and 8081
 | daemon-port = 8313
 | --daemon-port=8313
 |-
